@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "adsEnabled": false,
+  "appOpenEnabled": true,
+  "appOpenAdUnitId": "R-M-20743177-7",
+  "rewardedEnabled": true,
+  "rewardedAdUnitId": "R-M-20743177-6",
+  "interstitialEnabled": true,
+  "interstitialAdUnitId": "R-M-20743177-5",
+  "bannerEnabled": true,
+  "bannerAdUnitId": "R-M-20743177-1",
+  "nativeEnabled": true,
+  "nativeAdUnitId": "R-M-20743177-2",
+  "fullscreenIntervalSeconds": 30,
+  "interstitialEveryDetails": 1,
+  "nativeEveryItems": 6,
+  "loadTimeoutSeconds": 20,
+  "cacheTtlSeconds": 3600,
+  "maintenance": {
+    "enabled": false,
+    "title": "Технические работы",
+    "message": "Приложение временно недоступно: ведутся технические работы. Вы можете установить RuStore с официального сайта.",
+    "buttonText": "Установить RuStore",
+    "buttonUrl": "https://www.rustore.ru/instruction"
+  },
+  "preDownloadInterstitialEnabled": true,
+  "nativeHomeEnabled": true,
+  "nativeDetailsEnabled": true,
+  "nativeDownloadReviewEnabled": true,
+  "nativeDownloadsEnabled": true,
+  "rewardedQuietSeconds": 60,
+  "rewardedFullscreenFreeSeconds": 300
+}
